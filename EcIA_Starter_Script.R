@@ -36,6 +36,16 @@ ggplot(data = Aquatic_Invertebrate_Pond_Netting, aes(x = speciesName, y = indivi
 
 
 
+
+
+
+
+
+
+
+
+
+
 ##########
 ## Bats ##
 ##########
@@ -133,6 +143,13 @@ ggplot(bat_data_south, aes(x = 1, y = detections, fill = reorder(species, -detec
     title = "Bat Species' AudioMoth Detections (South Slope)",
     fill = "Species"
   )
+
+
+
+
+
+
+
 
 
 
@@ -399,6 +416,16 @@ ggplot(all_days, aes(x = detections, y = species, fill = day)) +
 
 
 
+
+
+
+
+
+
+
+
+
+
 ##################################
 ## Birds - Point and Count Data ##
 ##################################
@@ -464,6 +491,16 @@ ggplot(Birds_South_Slope_Point_and_Count, aes(x = scientificName, y = individual
 
 
 
+
+
+
+
+
+
+
+
+
+
 ###################################
 ## Invertebrates - Moth Trapping ##
 ###################################
@@ -506,6 +543,17 @@ southplot<-ggplot(Invertebrates_South_Slope_Moth_Trap, aes(x = speciesName, y = 
 
 
 wrap_plots(northplot, southplot, nrow = 1)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
