@@ -1,4 +1,4 @@
-    # Ecological Impact Assessment
+    # Ecological Impact Assessment R Code for Graphs
 
 library(tidyverse) 
 library(ggplot2)
@@ -6,20 +6,28 @@ ibrary(dplyr)
 library(patchwork)
 
     # The following set of code will NOT work if these 4 libraries are not active
-          
+
+# Import Aquatic Invertebrates Pond Netting CSV File
+# Import Birds North Slope Point and Count CSV File
+# Import Birds South Slope Point and Count CSV File
+# Import Invertebrates North Slope Moth Trap CSV File
+# Import Invertebrates South Slope Moth Trap CSV File
+# Import Invertebrates North Slope Sweep Netting CSV File
+# Import Invertebrates South Slope Sweep Netting CSV File
+
+
 ###########################
 ## Aquatic Invertebrates ##
 ###########################
 
-# Import Aquatic Invertebrates Pond Netting CSV File"
-
+# this code is making a custom vertical bar chart
 ggplot(data = Aquatic_Invertebrate_Pond_Netting, aes(x = speciesName, y = individualCount)) +
-  geom_col(fill = "skyblue2") +
-  scale_y_continuous(
+  geom_col(fill = "skyblue2") +                            # making the bars sky blue
+  scale_y_continuous(                                      # ensuring the y axis goes up in increments of 2 up to 10
     limits = c(0, 10),
     breaks = seq(0, 10, by = 2)
   ) +
-  labs(
+  labs(                                                     # adding title, x axis and y axis labels
     title = "Aquatic Invertebrates (South Slope Bog)",
     x = "Species Name",
     y = "Individual Count"
@@ -27,8 +35,8 @@ ggplot(data = Aquatic_Invertebrate_Pond_Netting, aes(x = speciesName, y = indivi
   theme_classic() +
   theme(
     panel.grid.major.y = element_line(color = "grey85", linewidth = 0.5), 
-    axis.text.x = element_text(angle = 45, vjust = 1, hjust = 1),
-    plot.title = element_text(hjust = 0.5),
+    axis.text.x = element_text(angle = 45, vjust = 1, hjust = 1),                 # tilting the x axis labels so they don't overlap
+    plot.title = element_text(hjust = 0.5),                                       # keeping the title in the midde of the graph
     text = element_text(size = 10)
   ) 
 
@@ -53,7 +61,8 @@ ggplot(data = Aquatic_Invertebrate_Pond_Netting, aes(x = speciesName, y = indivi
         #################
         ## North Slope ##
         #################
-                
+
+# This is creating a dataframe with all the identified bats on the north                
 bat_data_north <- data.frame(
   species = c("Common pipistrelle (Pipistrellus pipistrellus)",
               "Natterer's bat (Myotis nattereri)",
@@ -71,17 +80,17 @@ bat_data_north <- data.frame(
               "Alcathoe bat (Myotis alcathoe)",
               "Brandt's bat  (Myotis brandtii)"
 ),
-  detections = c(11,7,7,7,5,1,4,5,3,6,7,2,8,4,1)
+  detections = c(11,7,7,7,5,1,4,5,3,6,7,2,8,4,1) # and adding the number of audiomoth detections to each one
 )
 
-# 1. Arrange your colours in smooth spectral order (green -> teal -> blue -> purple -> pink)
+# arranging the colours in smooth spectral order
 ombre_anchors <- c("palegreen", "mediumaquamarine","lightseagreen", "skyblue", "mediumpurple1", "violet", "plum1")
 
-# 2. Generate a smooth gradient matching the exact number of species in your data
+# generating a smooth gradient matching the exact number of species in the data
 num_species <- length(unique(bat_data_north$species))
 ombre_palette <- colorRampPalette(ombre_anchors)(num_species)
 
-# 3. Plot with the ombré fill
+# plotting with the ombré fill
 ggplot(bat_data_north, aes(x = 1, y = detections, fill = reorder(species, -detections))) +
   geom_bar(stat = "identity", width = 1, color = "white") +
   coord_polar("y", start = 0) +
@@ -104,6 +113,7 @@ ggplot(bat_data_north, aes(x = 1, y = detections, fill = reorder(species, -detec
         ## South Slope ##
         #################
 
+# This is creating a dataframe with all the identified bats on the south
 bat_data_south <- data.frame(
   species = c(
     "Serotine bat (Eptesicus serotinus)",
@@ -115,17 +125,17 @@ bat_data_south <- data.frame(
     "Grey long-eared bat (Plecotus austriacus)",
     "Leisler's bat (Nyctalus leisleri)"
   ),
-  detections = c(5, 2, 4, 4, 6, 5, 2, 6)
+  detections = c(5, 2, 4, 4, 6, 5, 2, 6) # and adding the number of audiomoth detections to each one
 )
 
-# 1. Arrange your colours in smooth spectral order
+# arranging the colours in smooth spectral order
 ombre_anchors_south <- c("palegreen", "mediumaquamarine", "skyblue", "mediumpurple1", "violet", "plum1")
 
-# 2. Generate a smooth gradient matching the exact number of species in the SOUTH data
+# this is counting how many unique bat species are in the dataset and generating a custom color gradient with that exact number of shades for plotting.
 num_species_south <- length(unique(bat_data_south$species))
 ombre_palette_south <- colorRampPalette(ombre_anchors_south)(num_species_south)
 
-# 3. Plot with the ombré fill
+# plotting with the ombré fill
 ggplot(bat_data_south, aes(x = 1, y = detections, fill = reorder(species, -detections))) +
   geom_bar(stat = "identity", width = 1, color = "white") +
   coord_polar("y", start = 0) +
@@ -164,6 +174,7 @@ ggplot(bat_data_south, aes(x = 1, y = detections, fill = reorder(species, -detec
         ## North Slope ##
         #################
 
+# This is creating a dataframe with all the identified birds on the north slope on day one of sampling   
 bird_north_day1 <- data.frame(
   species = c("Eurasian collared dove (Streptopelia decaocto)",
               "Eurasian blue tit (Cyanistes caeruleus)",
@@ -185,10 +196,10 @@ bird_north_day1 <- data.frame(
               "Red-billed chough (Pyrrhocorax pyrrhocorax)",
               "European Stonechat (Saxicola rubicola)"
 ),
-detections = c(1,1,3,2,2,2,2,4,1,2,1,1,1,1,1,2,1,1,1)
+detections = c(1,1,3,2,2,2,2,4,1,2,1,1,1,1,1,2,1,1,1)  # and adding the number of audiomoth detections to each one
 )
 
-
+# This is creating a dataframe with all the identified birds on the north slope on day two of sampling   
 bird_north_day2 <- data.frame(
   species = c(
     "Eurasian collared dove (Streptopelia decaocto)",
@@ -213,10 +224,10 @@ bird_north_day2 <- data.frame(
     "Goldcrest (Regulus regulus)", 
     "Carrion crow (Corvus corone)"
 ),
-  detections = c(1,2,5,1,1,1,4,2,5,1,2,2,1,1,2,1,1,1,1,2,1)
+  detections = c(1,2,5,1,1,1,4,2,5,1,2,2,1,1,2,1,1,1,1,2,1) # and adding the number of audiomoth detections to each one
 )
 
-  
+# This is creating a dataframe with all the identified birds on the north slope on day three of sampling   
 bird_north_day3 <- data.frame(
   species = c("Eurasian blue tit (Cyanistes caeruleus)",
               "European robin (Erithacus rubecula)",
@@ -238,7 +249,7 @@ bird_north_day3 <- data.frame(
               "Rook (Corvus frugilegus)",
               "Eurasian blackcap (Sylvia atricapilla)"
 ),
-  detections = c(1,2,2,1,2,2,2,1,1,2,1,1,2,1,2,2,1,1,1)
+  detections = c(1,2,2,1,2,2,2,1,1,2,1,1,2,1,2,2,1,1,1) # and adding the number of audiomoth detections to each one
 )
 
 
@@ -246,13 +257,14 @@ bird_north_day3 <- data.frame(
             ## Vertical Histogram - North Slope ##
             ######################################
 
+# this is combing the 3 previous datasets to create 1, whilst remembering the order
 all_days <- bind_rows(
   bird_north_day1 %>% mutate(day = "Day 1 (14th)"),
   bird_north_day2 %>% mutate(day = "Day 2 (15th)"),
   bird_north_day3 %>% mutate(day = "Day 3 (16th)")
 )
 
-# Chronological order
+# put them in chronological order
 all_days$day <- factor(
   all_days$day,
   levels = c("Day 1 (14th)", "Day 2 (15th)", "Day 3 (16th)")
@@ -272,7 +284,7 @@ ggplot(all_days, aes(x = detections, y = species, fill = day)) +
     hjust = -0.3,
     size = 3
   ) +
-  scale_fill_manual(values = c(
+  scale_fill_manual(values = c(       # manually adding in the colours for each day
     "Day 1 (14th)" = "lightgreen",
     "Day 2 (15th)" = "skyblue",
     "Day 3 (16th)" = "mediumpurple1"
@@ -293,7 +305,7 @@ ggplot(all_days, aes(x = detections, y = species, fill = day)) +
         #################
         ## South Slope ##
         #################
-
+# This is creating a dataframe with all the identified birds on the south slope on day one of sampling   
 bird_south_day1 <- data.frame(
   species = c(
     "Eurasian collared dove (Streptopelia decaocto)",
@@ -324,10 +336,10 @@ bird_south_day1 <- data.frame(
               "Red-billed chough (Pyrrhocorax pyrrhocorax)",
               "European greenfinch (Chloris chloris)"
 ),
-  detections = c(1,1,1,3,6,4,1,4,6,2,2,7,3,2,4,2,1,1,2,3,1,2,1,1,1,1,1)
+  detections = c(1,1,1,3,6,4,1,4,6,2,2,7,3,2,4,2,1,1,2,3,1,2,1,1,1,1,1) # and adding the number of audiomoth detections to each one
 )
 
-
+# This is creating a dataframe with all the identified birds on the south slope on day two of sampling   
 bird_south_day2 <- data.frame(
   species = c("Carrion crow (Corvus corone)",
               "Eurasian blue tit (Cyanistes caeruleus)",
@@ -345,11 +357,11 @@ bird_south_day2 <- data.frame(
               "Common raven (Corvus corax)",
               "Common linnet (Linaria cannabina)"
 ),
-detections = c(1,1,2,2,1,2,2,2,1,2,2,2,2,1,1)
+detections = c(1,1,2,2,1,2,2,2,1,2,2,2,2,1,1) # and adding the number of audiomoth detections to each one
 )
 
 
-
+# This is creating a dataframe with all the identified birds on the south slope on day three of sampling   
 bird_south_day3 <- data.frame(
   species = c("Carrion crow (Corvus corone)",
               "Eurasian blue tit (Cyanistes caeruleus)",
@@ -358,26 +370,27 @@ bird_south_day3 <- data.frame(
               "Long-tailed tit (Aegithalos caudatus)",
               "Grey wagtail (Motacilla cinerea)"
 ),
-detections = c(1,1,1,1,1,1)
+detections = c(1,1,1,1,1,1) # and adding the number of audiomoth detections to each one
 )
 
             ######################################
             ## Vertical Histogram - South SLope ##
             ######################################
 
+# this is combing the 3 previous datasets to create 1, whilst remembering the order
 all_days <- bind_rows(
   bird_south_day1 %>% mutate(day = "Day 1 (14th)"),
   bird_south_day2 %>% mutate(day = "Day 2 (15th)"),
   bird_south_day3 %>% mutate(day = "Day 3 (16th)")
 )
 
-# Chronological order
+# putting them in chronological order
 all_days$day <- factor(
   all_days$day,
   levels = c("Day 1 (14th)", "Day 2 (15th)", "Day 3 (16th)")
 )
 
-# Made The Order Alphabetical
+# making The order alphabetical
 all_days$species <- factor(
   as.character(all_days$species),
   levels = rev(sort(unique(as.character(all_days$species))))
@@ -392,7 +405,7 @@ ggplot(all_days, aes(x = detections, y = species, fill = day)) +
     size = 3
   ) +
   scale_fill_manual(values = c(
-    "Day 1 (14th)" = "lightgreen",
+    "Day 1 (14th)" = "lightgreen",                        # manually adding in the colours for each day
     "Day 2 (15th)" = "skyblue",
     "Day 3 (16th)" = "mediumpurple1"
   )) +
@@ -434,6 +447,7 @@ ggplot(all_days, aes(x = detections, y = species, fill = day)) +
         ## North Slope ##
         #################
 
+# making a bar chart for the north slope
 ggplot(Birds_North_Slope_Point_and_Count, aes(x = scientificName, y = individualCount, fill = as.numeric(factor(scientificName)))) +
   geom_col() +
   scale_fill_gradientn(
@@ -461,6 +475,7 @@ ggplot(Birds_North_Slope_Point_and_Count, aes(x = scientificName, y = individual
         ## South Slope ##
         #################
 
+# making a bar chart for the south slope 
 ggplot(Birds_South_Slope_Point_and_Count, aes(x = scientificName, y = individualCount, fill = as.numeric(factor(scientificName)))) +
   geom_col() +
   scale_fill_gradientn(
@@ -509,6 +524,7 @@ ggplot(Birds_South_Slope_Point_and_Count, aes(x = scientificName, y = individual
         ## North Slope ##
         #################
 
+# making a pie chart for audiomoth detections of bats on north slope
 northplot<-ggplot(Invertebrates_North_Slope_Moth_Trap, aes(x = speciesName, y = organismQuantity)) +
   geom_col(fill = "lightseagreen") +
   scale_y_continuous(limits = c(0, 14), breaks = seq(0, 14, by = 2)) +
@@ -527,6 +543,7 @@ northplot<-ggplot(Invertebrates_North_Slope_Moth_Trap, aes(x = speciesName, y = 
         ## South Slope ##
         #################
 
+# making a pie chart for audiomoth detections of bats on south slope
 southplot<-ggplot(Invertebrates_South_Slope_Moth_Trap, aes(x = speciesName, y = organismQuantity)) +
   geom_col(fill = "lightseagreen") +
   scale_y_continuous(limits = c(0, 14), breaks = seq(0, 14, by = 2)) +
@@ -542,7 +559,7 @@ southplot<-ggplot(Invertebrates_South_Slope_Moth_Trap, aes(x = speciesName, y = 
   )
 
 
-wrap_plots(northplot, southplot, nrow = 1)
+wrap_plots(northplot, southplot, nrow = 1) # puts the two graphs on the same page next to each other
 
 
 
@@ -570,13 +587,13 @@ wrap_plots(northplot, southplot, nrow = 1)
             #################
             
 
-# 1. Summarize counts so each species/habitat combination has only 1 number
+# Summarises counts so each species/habitat combination has only 1 number
 summary_invert_north <- Invertebrates_North_Slope_Sweep_Netting %>%
   group_by(scientificName, habitatType) %>%
   summarise(total_count = sum(organismQuantity, na.rm = TRUE), .groups = "drop") %>%
   filter(total_count > 0)
 
-# 2. Plot horizontal stacked bars with your custom color palette
+# plots horizontal stacked bars with your custom color palette
 ggplot(summary_invert_north, aes(x = total_count, y = scientificName, fill = habitatType)) +
   geom_col(position = "stack") +
   geom_text(aes(label = total_count),
@@ -599,13 +616,13 @@ ggplot(summary_invert_north, aes(x = total_count, y = scientificName, fill = hab
             ## South slope ##
             #################
 
-# 1. Summarize counts so each species/habitat combination has only 1 number
+# Summarises counts so each species/habitat combination has only 1 number
 summary_invert_south <- Invertebrates_South_Slope_Sweep_Netting %>%
   group_by(scientificName, habitatType) %>%
   summarise(total_count = sum(organismQuantity, na.rm = TRUE), .groups = "drop") %>%
   filter(total_count > 0)
 
-# 2. Plot horizontal stacked bars with your custom color palette
+# plots horizontal stacked bars with your custom color palette
 ggplot(summary_invert_south, aes(x = total_count, y = scientificName, fill = habitatType)) +
   geom_col(position = "stack") +
   geom_text(aes(label = total_count),
@@ -622,8 +639,6 @@ ggplot(summary_invert_south, aes(x = total_count, y = scientificName, fill = hab
   theme_minimal() +
   theme(plot.title = element_text(hjust = 0.5),
         axis.text.y = element_text(face = "italic"))
-
-
 
 
 # All code was created using "R All-In_One for Dummies", The R Graph Gallery, Resources from The University of Edinburgh and Google AI. 
