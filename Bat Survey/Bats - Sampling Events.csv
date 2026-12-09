@@ -1,0 +1,54 @@
+eventID,samplingProtocol,samplingEffort,sampleSizeValue,sampleSizeUnit,eventDate,eventTime,startDayOfYear,eventRemarks,country,countryCode,locality,locationID,decimalLatitude,decimalLongitude,geodeticDatum,coordinateUncertaintyInMeters,type
+NS-BBS-AUBA-E139-1,Audiomoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///stocked.accusing.unclaimed,,,,WGS84,,Event
+NS-BBS-AUBA-M149-1,Audiomoth,5 minute recordings for 3.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBA-M149-2,Audiomoth,5 minute recordings for 3.5 hours ,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBA-E149-1,Audiomoth,5 minute recordings for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBA-E149-2,Audiomoth,5 minute recordings for 3.5 hours ,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBA-M159-1,Audiomoth,5 minute recordings for 3.5 hours ,,,14/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBA-M159-2,Audiomoth,5 minute recordings for 3.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBA-E159-1,Audiomoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///penny.prone.topics,,,,WGS84,,Event
+NS-BBS-AUBA-E159-3,Audiomoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///gosh.sweetly.toads,,,,WGS84,,Event
+NS-BBS-AUBA-M169-1,Audiomoth,5 minute recordings for 3.5 hours,,,16/09/2026,04:30:00UTC/07:00:00UTC,257,,Scotland,SCT,///penny.prone.topics,,,,WGS84,,Event
+NS-BBS-AUBA-M169-2,Audiomoth,5 minute recordings for 3.5 hours,,,16/09/2026,04:30:00UTC/07:00:00UTC,257,,Scotland,SCT,///gosh.sweetly.toads,,,,WGS84,,Event
+NS-BBS-AUBI-E139-1,Audiomoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///stocked.accusing.unclaimed,,,,WGS84,,Event
+NS-BBS-AUBI-M149-1,Audiomoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///stocked.accusing.unclaimed,,,,WGS84,,Event
+NS-BBS-AUBI-A149-1,Audiomoth,5 minute recordings for 2 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///stocked.accusing.unclaimed,,,,WGS84,,Event
+NS-BBS-AUBI-E149-1,Audiomoth,5 minute recordins for 3.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBI-E149-2,Audiomoth,5 minute recordins for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBI-M159-1,Audiomoth,5 minute recordings for 2.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBI-M159-2,Audiomoth,5 minute recordings for 2.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBI-A159-1,Audiomoth,5 minute recordings for 2 hours,,,15/09/2026,11:00:00UTC/13:00:00UTC,256,,Scotland,SCT,///quantity.snoozing.modifies,,,,WGS84,,Event
+NS-BBS-AUBI-A159-2,Audiomoth,5 minute recordings for 2 hours,,,15/09/2025,11:00:00UTC/13:00:00UTC,256,,Scotland,SCT,///sigh.swimmer.sedative,,,,WGS84,,Event
+NS-BBS-AUBI-E159-1,Audiomoth,5 minute recordins for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///penny.prone.topics,,,,WGS84,,Event
+NS-BBS-AUBI-E159-2,Audiomoth,5 minute recordins for 3.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///gosh.sweetly.toads,,,,WGS84,,Event
+NS-BBS-AUBI-M169-1,Audiomoth,5 minute recordings for 2.5 hours,,,16/09/2026,04:30:00UTC/07:00:00UTC,257,,Scotland,SCT,///penny.prone.topics,,,,WGS84,,Event
+NS-BBS-AUBI-M169-2,Audiomoth,5 minute recordings for 2.5 hours,,,16/09/2026,04:30:00UTC/07:00:00UTC,257,,Scotland,SCT,///gosh.sweetly.toads,,,,WGS84,,Event
+SS-BBS-AUBA-M149-1,Audiomoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS84,,Event
+SS-BBS-AUBA-M149-2,Audiomoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///replace.teardrop.imparting,,,,WGS84,,Event
+SS-BBS-AUBA-E139-3,Audiomoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///cone.tearfully.smelter,,,,WGS85,,Event
+SS-BBS-AUBA-M149-3,Audiomoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///cone.tearfully.smelter,,,,WGS86,,Event
+SS-BBS-AUBA-E149-1,Audiomoth,5 minute recordings for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS87,,Event
+SS-BBS-AUBA-E149-2,Audiomoth,5 minute recordings for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS88,,Event
+SS-BBS-AUBA-M159-2,Audiomoth,5 minute recordings for 2.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///sharpened.shapes.ruling,,,,WGS89,,Event
+SS-BBS-AUBA-E159-1,Audiomoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS90,,Event
+SS-BBS-AUBA-E159-2,Audiomoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///sharpened.shapes.ruling,,,,WGS91,,Event
+SS-BBS-AUBA-M169-1,Audiomoth,5 minute recordings for 2.5 hours,,,16/09/2026,04:30:00UTC/07:00:00UTC,257,,Scotland,SCT,///sharpened.shapes.ruling,,,,WGS92,,Event
+SS-BBS-AUBI-E139-1,Audimoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///clays.managed.rocks,,,,WGS84,,Event
+SS-BBS-AUBI-E139-2,Audimoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///derailed.paler.sweetener,,,,WGS84,,Event
+SS-BBS-AUBI-E139-3,Audimoth,5 minute recordings for 3.5 hours,,,13/09/2026,17:30:00UTC/21:00:00UTC,254,,Scotland,SCT,///cone.tearfully.smelter,,,,WGS84,,Event
+SS-BBS-AUBI-M149-1,Audimoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///clays.managed.rocks,,,,WGS84,,Event
+SS-BBS-AUBI-M149-2,Audimoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///derailed.paler.sweetener,,,,WGS84,,Event
+SS-BBS-AUBI-M149-3,Audimoth,5 minute recordings for 2.5 hours,,,14/09/2026,04:30:00UTC/07:00:00UTC,255,,Scotland,SCT,///cone.tearfully.smelter,,,,WGS84,,Event
+SS-BBS-AUBI-A149-1,Audimoth,5 minute recordings for 2 hours,,,14/09/2026,11:00:00UTC/13:00:00UTC,255,,Scotland,SCT,///clays.managed.rocks,,,,WGS84,,Event
+SS-BBS-AUBI-A149-2,Audimoth,5 minute recordings for 2 hours,,,14/09/2026,11:00:00UTC/13:00:00UTC,255,,Scotland,SCT,///derailed.paler.sweetener,,,,WGS84,,Event
+SS-BBS-AUBI-A149-3,Audimoth,5 minute recordings for 2 hours,,,14/09/2026,11:00:00UTC/13:00:00UTC,255,,Scotland,SCT,///cone.tearfully.smelter,,,,WGS84,,Event
+SS-BBS-AUBI-E149-1,Audimoth,5 minute recordings for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS84,,Event
+SS-BBS-AUBI-E149-2,Audimoth,5 minute recordings for 3.5 hours,,,14/09/2026,17:30:00UTC/21:00:00UTC,255,,Scotland,SCT,///replace.teardrop.imparting,,,,WGS84,,Event
+SS-BBS-AUBI-M159-1,Audimoth,5 minute recordings for 2.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS84,,Event
+SS-BBS-AUBI-M159-2,Audimoth,5 minute recordings for 2.5 hours,,,15/09/2026,04:30:00UTC/07:00:00UTC,256,,Scotland,SCT,///replace.teardrop.imparting,,,,WGS84,,Event
+SS-BBS-AUBI-A159-1,Audimoth,5 minute recordings for 2 hours,,,15/09/2026,11:00:00UTC/13:00:00UTC,256,,Scotland,SCT,///relegate.listening.greyhound,,,,WGS84,,Event
+SS-BBS-AUBI-A159-2,Audimoth,5 minute recordings for 2 hours,,,15/09/2026,11:00:00UTC/13:00:00UTC,256,,Scotland,SCT,///replace.teardrop.imparting,,,,WGS84,,Event
+SS-BBS-AUBI-E159-1,Audimoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///requiring.speared.cyber,,,,WGS84,,Event
+SS-BBS-AUBI-E159-2,Audimoth,5 minute recordings for 3.5 hours,,,15/09/2026,17:30:00UTC/21:00:00UTC,256,,Scotland,SCT,///sharpened.shapes.ruling,,,,WGS84,,Event
+SS-BBS-AUBI-M169-1,Audimoth,5 minute recordings for 2.5 hours,,,16/09/2026,05:30:00UTC/08:00:00UTC,257,,Scotland,SCT,///requiring.speared.cyber,,,,WGS84,,Event
+SS-BBS-AUBI-M169-2,Audimoth,5 minute recordings for 2.5 hours,,,16/09/2026,05:30:00UTC/08:00:00UTC,257,,Scotland,SCT,///sharpened.shapes.ruling,,,,WGS84,,Event

@@ -1,0 +1,47 @@
+eventID,occurrenceID,basisOfRecord,individualCount,organismQuantity,organismQuantityType,occurrenceStatus,scientificName,kingdom,phylum,class,order,family,infraspecificEpithet,taxonRank, ,type
+NS-BBS-PC-149-1,BBS-PC-149-1-1,HumanObservation,2,2,individuals,1,Troglodytes troglodytes,Animalia,Chordata,Aves,Passeriformes,Troglodytidae ,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-2,HumanObservation,3,3,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-3,HumanObservation,1,1,individuals,1,Parus major,Animalia,Chordata,Aves,Passeriformes,Paridae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-4,HumanObservation,2,2,individuals,1,Fringillia coelebs,Animalia,Chordata,Aves,Passeriformes,Fringillidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-5,HumanObservation,1,1,individuals,1,Cyanistes caeruleus,Animalia,Chordata,Aves,Passeriformes,Paridae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-6,HumanObservation,1,1,individuals,1,Numenius arquata,Animalia,Chordata,Aves,Charadriiformes,Scolopacidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-7,HumanObservation,2,2,individuals,1,Coloeus monedula,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-8,HumanObservation,1,1,individuals,1,Certhia familiaris,Animalia,Chordata,Aves,Passeriformes,Certhiidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-9,HumanObservation,4,4,individuals,1,Corvus corone/corvus cornix,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-10,HumanObservation,2,2,individuals,1,Periparus ater ,Animalia,Chordata,Aves,Passerformes,Paridae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-11,HumanObservation,3,3,individuals,1,Anthus pratensis,Animalia,Chordata,Aves,Passerformes,Motacillidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-12,HumanObservation,1,1,individuals,1,Ardea cinerea,Animalia,Chordata,Aves,Pelecaniformes,Ardeidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-13,HumanObservation,1,1,individuals,1,Haematopus ostralegus,Animalia,Chordata,Aves,Charadriiformes,Haematopodidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-14,HumanObservation,1,1,individuals,1,Tachybatus ruficollis,Animalia,Chordata,Aves,Podicipediformes,Podicipedidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-15,HumanObservation,4,4,individuals,1,Prunella modularis,Animalia,Chordata,Aves,Passeriformes,Prunellidae,,species,,Event
+NS-BBS-PC-149-1,BBS-PC-149-1-16,HumanObservation,2,2,individuals,1,Saxicola rubicola,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-1,HumanObservation,2,2,individuals,1,Troglodytes troglodytes,Animalia,Chordata,Aves,Passeriformes,Troglodytidae ,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-2,HumanObservation,1,1,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-3,HumanObservation,1,1,individuals,1,Parus major,Animalia,Chordata,Aves,Passeriformes,Paridae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-4,HumanObservation,2,2,individuals,1,Fringillia coelebs,Animalia,Chordata,Aves,Passeriformes,Fringillidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-5,HumanObservation,1,1,individuals,1,Cyanistes caeruleus,Animalia,Chordata,Aves,Passeriformes,Paridae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-6,HumanObservation,3,3,individuals,1,Coloeus monedula ,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-7,HumanObservation,5,5,individuals,1,Corvus corone/corvus cornix,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-8,HumanObservation,1,1,individuals,1,Periparus ater ,Animalia,Chordata,Aves,Passeriformes,Paridae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-9,HumanObservation,1,1,individuals,1,Anthus pratensis,Animalia,Chordata,Aves,Passeriformes,Motacillidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-10,HumanObservation,3,3,individuals,1,Prunella modularis,Animalia,Chordata,Aves,Passeriformes,Prunellidae,,species,,Event
+NS-BBS-PC-149-2,BBS-PC-149-2-11,HumanObservation,1,1,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-159-4,BBS-PC-159-4-1,HumanObservation,1,1,individuals,1,Corvus corone/corvus cornix,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-159-4,BBS-PC-159-4-2,HumanObservation,1,1,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-159-4,BBS-PC-159-4-3,HumanObservation,2,2,individuals,1,Anthus pratensis,Animalia,Chordata,Aves,Passeriformes,Motacillidae,,species,,Event
+NS-BBS-PC-159-4,BBS-PC-159-4-4,HumanObservation,1,1,individuals,1,Fringillia coelebs,Animalia,Chordata,Aves,Passeriformes,Fringillidae,,species,,Event
+NS-BBS-PC-159-5,BBS-PC-159-5-1,HumanObservation,13,13,individuals,1,Coloeus monedula ,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-159-5,BBS-PC-159-5-2,HumanObservation,1,1,individuals,1,Falco tinnunculus,Animalia,Chordata,Aves,Passeriformes,Falconidae,,species,,Event
+NS-BBS-PC-159-5,BBS-PC-159-5-3,HumanObservation,1,1,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-159-5,BBS-PC-159-5-4,HumanObservation,3,3,individuals,1,Corvus corone/corvus cornix,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-159-5,BBS-PC-159-5-5,HumanObservation,1,1,individuals,1,Troglodytes troglodytes,Animalia,Chordata,Aves,Passeriformes,Troglodytidae ,,species,,Event
+NS-BBS-PC-159-6,BBS-PC-159-6-1,HumanObservation,1,1,individuals,1,Corvus corone/corvus cornix,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-159-6,BBS-PC-159-6-2,HumanObservation,34,34,individuals,1,Coloeus monedula ,Animalia,Chordata,Aves,Passeriformes,Corvidae,,species,,Event
+NS-BBS-PC-159-6,BBS-PC-159-6-3,HumanObservation,1,1,individuals,1,Troglodytes troglodytes,Animalia,Chordata,Aves,Passeriformes,Troglodytidae ,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-1,HumanObservation,3,3,individuals,1,Erithacus rubecula,Animalia,Chordata,Aves,Passeriformes,Muscicapidae,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-2,HumanObservation,1,1,individuals,1,Troglodytes troglodytes,Animalia,Chordata,Aves,Passeriformes,Troglodytidae ,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-3,HumanObservation,1,1,individuals,1,Anthus pratensis,Animalia,Chordata,Aves,Passeriformes,Motacillidae,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-4,HumanObservation,2,2,individuals,1,Carduelis carduelis,Animalia,Chordata,Aves,Passeriformes,Fringillidae,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-5,HumanObservation,2,2,individuals,1,Turdus merula,Animalia,Chordata,Aves,Passeriformes,Turdidae,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-6,HumanObservation,1,1,individuals,1,Aquila chrysaetos,Animalia,Chordata,Aves,Passeriformes,Accipitridae ,,species,,Event
+NS-BBS-PC-159-7,BBS-PC-159-7-7,HumanObservation,1,1,individuals,1,Regulus regulus,Animalia,Chordata,Aves,Passeriformes,Regulidae ,,species,,Event

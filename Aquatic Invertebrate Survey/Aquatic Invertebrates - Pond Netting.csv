@@ -1,0 +1,14 @@
+eventID,occurrenceID,basisOfRecord,eventDate,kingdom,scientificName,commonName,speciesName,taxonRank,decimalLatitude,decimalLongitude,geodeticDatum,countryCode,individualCount,organismQuantity,organismQuantityType,occurrenceStatus
+SS-INV-PD-139-1,SS-INV-PD-139-1-1,HumanObservation,13/09/2026,Animalia,Anisoptera,Dragonfly,Dragonfly Larvae (Anisoptera),order,55.69698,5.28178,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-139-2,SS-INV-PD-139-2-1,HumanObservation,13/09/2026,Animalia,Diptera,Fly,Fly Larvae (Diptera),order,55.69672,5.28257,WGS 84,SCT,1,1,individuals,present
+,SS-INV-PD-139-2-2,HumanObservation,13/09/2026,Animalia,Coleoptera,Beetle,Beetle (Coleoptera),order,55.69672,5.28257,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-139-3,SS-INV-PD-139-3-1,HumanObservation,13/09/2026,Animalia,Anisoptera,Dragonfly,Dragonfly Larvae (Anisoptera),order,55.69638,5.28257,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-149-1,SS-INV-PD-149-1-1,HumanObservation,14/09/2026,Animalia,Anisoptera,Dragonfly,Dragonfly Larvae (Anisoptera),order,55.6971,5.28124,WGS 84,SCT,3,3,individuals,present
+SS-INV-PD-149-2,SS-INV-PD-149-2-1,HumanObservation,14/09/2026,Animalia,Emphermera,Mayfly,Mayfly Larvae (Emphermera),genus,55.69741,5.28186,WGS 84,SCT,6,6,individuals,present
+,SS-INV-PD-149-2-2,HumanObservation,14/09/2026,Animalia,Dytiscidae,Diving Beetle,Diving Beetle (Dytiscidae),family,55.69741,5.28186,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-149-3,SS-INV-PD-149-3-1,HumanObservation,14/09/2026,Animalia,Anisoptera,Dragonfly,Dragonfly Larvae (Anisoptera),order,55.69696,5.28194,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-149-4,SS-INV-PD-149-4-1,HumanObservation,14/09/2026,Animalia,Anisoptera,Dragonfly,Dragonfly Larvae (Anisoptera),order,55.69558,5.27824,WGS 84,SCT,1,1,individuals,present
+,SS-INV-PD-149-4-2,HumanObservation,14/09/2026,Animalia,Zygoptera,Damselfly,Damselfly Larvae (Zygoptera),order,55.69558,5.27824,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-149-5,SS-INV-PD-149-5-1,HumanObservation,14/09/2026,Animalia,Zygoptera,Damselfly,Damselfly Larvae (Zygoptera),order,55.6957,5.28012,WGS 84,SCT,4,4,individuals,present
+,SS-INV-PD-149-5-2,HumanObservation,14/09/2026,Animalia,Dytiscus marginalis,Great Diving Beetle,Great Diving Beetle (Dytiscus marginalis),species,55.6957,5.28012,WGS 84,SCT,1,1,individuals,present
+SS-INV-PD-149-6,SS-INV-PD-149-6-1,HumanObservation,14/09/2026,Animalia,Zygoptera,Damselfly,Damselfly Larvae (Zygoptera),order,55.6956,5.2788,WGS 84,SCT,4,4,individuals,present
